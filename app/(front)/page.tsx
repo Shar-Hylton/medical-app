@@ -1,12 +1,11 @@
-import React from 'react';
-import Hero from '@/components/Frontend/Hero'
+import React from "react";
+import Hero from "@/components/Frontend/Hero";
 
-
-export default function Home(){
+export default function Home() {
   return (
-     <section className="">
+    <section className="">
+     
       <Hero />
     </section>
-  
-  )
+  );
 }
